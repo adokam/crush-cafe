@@ -4,316 +4,242 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Crush Cafe — Gwarinpa, Abuja | Food, Drinks &amp; Fun</title>
-<meta name="description" content="Crush Cafe in Gwarinpa, Abuja — a family-friendly cafe and restaurant with grilled meat, burgers, shawarma, pizza, pasta, mini-golf, table tennis, live music and a beautiful garden. Open Monday to Sunday, 7am to 10pm.">
+<meta name="description" content="Crush Cafe in Gwarinpa, Abuja — good food, great vibes. Grills, burgers, shawarma, pizza and pasta, with mini-golf, table tennis and a beautiful garden. Open every day, 7am to 10pm.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--red:#c0392b;--red-dark:#96281b;--gold:#f5b301;--cream:#fff8ef;--ink:#22201d;--muted:#6b655c;--green:#1e7a4c}
+:root{--navy:#0a2a4a;--navy2:#0f2f4d;--navy3:#081f36;--gold:#c9a96a;--cream:#f4efe6;--muted:#9fb0c0}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
-h1,h2,h3{font-family:'Playfair Display',serif}
+body{font-family:'Poppins',system-ui,sans-serif;color:var(--cream);background:var(--navy);line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600}
 img{max-width:100%;display:block}
-a{color:var(--red);text-decoration:none}
-.container{max-width:1100px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.08);z-index:50}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;max-width:1100px;margin:0 auto}
-.logo{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;color:var(--red)}
-.logo span{color:var(--gold)}
-.nav-links{display:flex;gap:22px;list-style:none}
-.nav-links a{color:var(--ink);font-weight:500;font-size:.95rem}
-.nav-links a:hover{color:var(--red)}
-.btn{display:inline-block;background:var(--red);color:#fff;padding:12px 26px;border-radius:30px;font-weight:600;border:0;cursor:pointer}
-.btn:hover{background:var(--red-dark)}
-.btn.gold{background:var(--gold);color:#222}
-.btn.gold:hover{background:#e0a400}
-.hero{position:relative;min-height:520px;display:flex;align-items:center;color:#fff;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('images/hero.jpg') center/cover no-repeat #333}
-.hero .container{padding:90px 20px}
-.hero h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1;margin-bottom:16px}
-.hero p{font-size:1.15rem;max-width:560px;margin-bottom:26px}
-.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
-.badge{display:inline-block;background:var(--gold);color:#222;font-weight:700;padding:6px 14px;border-radius:20px;font-size:.85rem;margin-bottom:18px}
-section{padding:70px 0}
-section h2{font-size:2.1rem;text-align:center;margin-bottom:8px}
-.subtitle{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 40px}
-.about{background:var(--cream)}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.about-grid img{border-radius:16px;width:100%;height:340px;object-fit:cover}
-.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:24px}
-.feature{background:#fff;border:1px solid #eee;border-radius:12px;padding:16px;text-align:center;font-weight:600;font-size:.95rem}
-.feature span{font-size:1.6rem;display:block;margin-bottom:6px}
+a{color:var(--gold);text-decoration:none}
+.container{max-width:1000px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+h2{font-size:1.7rem;line-height:1.25;margin:10px 0 12px}
+.center{text-align:center}
+section{padding:56px 0}
+header{position:sticky;top:0;background:var(--navy);z-index:50;border-bottom:1px solid rgba(201,169,106,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;max-width:1000px;margin:0 auto}
+.logo{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;color:var(--gold)}
+.nav-links{display:flex;gap:20px;list-style:none}
+.nav-links a{color:var(--cream);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.btn{display:inline-block;background:var(--navy3);color:var(--cream);padding:11px 24px;border-radius:30px;font-weight:600;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--gold)}
+.btn:hover{background:var(--gold);color:var(--navy3)}
+/* Hero */
+.hero{padding:28px 20px 10px}
+.hero-panel{position:relative;border-radius:22px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end;justify-content:center;text-align:center;background:url('images/hero.jpg') center/cover no-repeat #123}
+.hero-panel::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(4,18,34,.88))}
+.hero-inner{position:relative;z-index:2;padding:40px 22px 36px;max-width:640px}
+.hero-inner h1{font-size:clamp(1.7rem,4.5vw,2.4rem);line-height:1.2;margin:12px 0 14px}
+.hero-inner p{color:#e8e2d5;font-size:.98rem;margin-bottom:22px}
+/* Image nav cards */
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card3{position:relative;border-radius:18px;overflow:hidden;min-height:300px;display:flex;align-items:flex-end;background:#123}
+.card3 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card3::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(4,18,34,.85))}
+.card3 span{position:relative;z-index:2;color:#fff;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.9rem;padding:18px}
+/* Intro */
+.intro p{color:#d8d2c6;max-width:560px;margin:0 auto}
+/* Four tall cards */
+.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card4{position:relative;border-radius:18px;overflow:hidden;min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;background:#123}
+.card4 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card4::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(4,18,34,.9))}
+.card4 .txt{position:relative;z-index:2;padding:18px}
+.card4 .lbl{font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.card4 h3{font-size:1.15rem;margin:6px 0 4px}
+.card4 p{font-size:.88rem;color:#e8e2d5}
+/* Awaits */
+.await-row{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;padding:22px 0;border-bottom:1px solid rgba(201,169,106,.18)}
+.await-row img{border-radius:16px;width:100%;height:230px;object-fit:cover}
+.await-row h3{font-size:1.3rem;margin-bottom:6px}
+.await-row p{color:#d8d2c6;font-size:.95rem}
+.await-row:nth-child(even) .await-img{order:2}
 /* Menu */
-.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:30px}
-.tab{padding:10px 20px;border-radius:30px;border:1px solid #ddd;background:#fff;cursor:pointer;font-weight:600;font-family:'Poppins',sans-serif}
-.tab.active{background:var(--red);color:#fff;border-color:var(--red)}
-.menu-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
-.menu-item{display:flex;justify-content:space-between;gap:16px;padding:14px 18px;border-bottom:1px dashed #ddd}
-.menu-item .name{font-weight:600}
-.menu-item .price{font-weight:700;color:var(--red);white-space:nowrap}
-.menu-cat{display:none}
-.menu-cat.active{display:block}
-.note{text-align:center;color:var(--muted);font-size:.9rem;margin-top:24px}
-/* Gallery */
-.gallery{background:var(--cream)}
-.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-.gallery-grid figure{border-radius:14px;overflow:hidden;background:#ddd;position:relative}
-.gallery-grid img{width:100%;height:240px;object-fit:cover}
-.gallery-grid figcaption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;padding:28px 14px 12px;font-weight:600;font-size:.95rem}
-/* Activities */
-.activities-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.activity{border:1px solid #eee;border-radius:14px;padding:26px 20px;text-align:center}
-.activity span{font-size:2.2rem;display:block;margin-bottom:10px}
-.activity h3{font-size:1.2rem;margin-bottom:6px}
-.activity p{color:var(--muted);font-size:.95rem}
+.dishes{display:grid;grid-template-columns:1fr 1fr;gap:6px 30px;max-width:760px;margin:0 auto}
+.dish{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px dashed rgba(201,169,106,.35);font-size:.95rem}
+.dish .price{color:var(--gold);font-weight:600;white-space:nowrap}
+.note{text-align:center;color:var(--muted);font-size:.85rem;margin-top:22px}
+/* Before you visit */
+.checks{max-width:640px;margin:0 auto}
+.check{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid rgba(201,169,106,.18)}
+.check .tick{flex:0 0 30px;height:30px;border:1px solid var(--gold);border-radius:50%;color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:700}
+.check h3{font-size:1.05rem;margin-bottom:2px}
+.check p{color:#d8d2c6;font-size:.92rem}
 /* Reviews */
-.reviews{background:var(--cream)}
-.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-.review{background:#fff;border-radius:14px;padding:24px;box-shadow:0 4px 16px rgba(0,0,0,.05)}
-.stars{color:var(--gold);font-size:1.2rem;letter-spacing:2px}
-.review p{margin:12px 0;font-style:italic;color:#444}
-.review .who{font-weight:700}
-.rating-big{text-align:center;margin-bottom:30px}
-.rating-big .num{font-size:3rem;font-weight:700;color:var(--red);font-family:'Playfair Display',serif}
-/* Visit */
-.visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
-.visit-card{border:1px solid #eee;border-radius:14px;padding:26px}
-.visit-card h3{margin-bottom:12px}
-.hours-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #eee}
-footer{background:#1c1a18;color:#ddd;padding:44px 0 24px}
-footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
-footer h3{color:#fff;margin-bottom:12px;font-size:1.1rem}
-footer a{color:#ddd}
-footer .bottom{text-align:center;margin-top:30px;padding-top:18px;border-top:1px solid #333;font-size:.85rem;color:#999}
-@media(max-width:700px){.nav-links{display:none}.about-grid{grid-template-columns:1fr}}
+.rating-big{text-align:center}
+.rating-big .num{font-family:'Playfair Display',serif;font-size:2.4rem;color:var(--gold)}
+.rating-big p{color:#d8d2c6}
+.quote{max-width:560px;margin:22px auto 0;text-align:center;font-style:italic;color:#e8e2d5;font-size:.98rem}
+/* CTA */
+.cta-panel{position:relative;border-radius:22px;overflow:hidden;min-height:360px;display:flex;align-items:center;justify-content:center;text-align:center;background:url('images/photo-06.jpg') center/cover no-repeat #123}
+.cta-panel::after{content:"";position:absolute;inset:0;background:rgba(4,18,34,.72)}
+.cta-inner{position:relative;z-index:2;padding:40px 22px;max-width:560px}
+.cta-inner h2{font-size:1.8rem}
+.cta-inner p{color:#e8e2d5;margin-bottom:22px;font-size:.95rem}
+.final{border-radius:22px;overflow:hidden;position:relative;min-height:340px;display:flex;align-items:center;justify-content:center;text-align:center;background:url('images/photo-01.jpg') center/cover no-repeat #123}
+.final::after{content:"";position:absolute;inset:0;background:rgba(4,18,34,.78)}
+.final-inner{position:relative;z-index:2;padding:40px 22px;max-width:560px}
+.final-inner p{color:#e8e2d5;font-size:.95rem;margin-bottom:8px}
+.final-inner .contact{margin:16px 0 22px;line-height:1.9}
+footer{padding:30px 0 26px;text-align:center;border-top:1px solid rgba(201,169,106,.25)}
+footer .socials{display:flex;gap:12px;justify-content:center;margin:14px 0}
+footer .socials a{width:38px;height:38px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:.8rem}
+footer .strip{display:inline-block;border:1px solid rgba(201,169,106,.4);border-radius:30px;padding:8px 20px;font-size:.8rem;color:var(--muted);margin-top:10px}
+@media(max-width:760px){
+  .nav-links{display:none}
+  .cards3,.cards4{grid-template-columns:1fr}
+  .card3,.card4{min-height:260px}
+  .await-row{grid-template-columns:1fr}
+  .await-row:nth-child(even) .await-img{order:0}
+  .dishes{grid-template-columns:1fr}
+  h2{font-size:1.5rem}
+}
 </style>
 </head>
 <body>
 
 <header>
   <nav class="nav">
-    <a class="logo" href="#">Crush <span>Café</span></a>
+    <a class="logo" href="#">Crush Café</a>
     <ul class="nav-links">
-      <li><a href="#about">About</a></li>
       <li><a href="#menu">Menu</a></li>
-      <li><a href="#gallery">Gallery</a></li>
-      <li><a href="#activities">Activities</a></li>
-      <li><a href="#visit">Visit Us</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
-    <a class="btn" href="https://glovoapp.com/ng/en/abuja/crush-cafe-abj/" target="_blank" rel="noopener">Order Online</a>
+    <a class="btn" href="https://glovoapp.com/ng/en/abuja/crush-cafe-abj/" target="_blank" rel="noopener">Order Now</a>
   </nav>
 </header>
 
 <section class="hero">
   <div class="container">
-    <span class="badge">★ 4.2 — 7,677 Google reviews</span>
-    <h1>Good food. Great vibes.<br>Crush Cafe, Gwarinpa.</h1>
-    <p>A family-friendly café and restaurant in the heart of Gwarinpa, Abuja — grilled meat, burgers, shawarma, pizza and pasta, with mini-golf, table tennis, live music and a beautiful garden to enjoy it all in.</p>
-    <div class="cta">
-      <a class="btn gold" href="#menu">See the Menu</a>
-      <a class="btn" href="https://glovoapp.com/ng/en/abuja/crush-cafe-abj/" target="_blank" rel="noopener">Order on Glovo</a>
+    <div class="hero-panel">
+      <div class="hero-inner">
+        <span class="eyebrow">A Family Café &amp; Restaurant Experience</span>
+        <h1>Good food. Great vibes.<br>Unforgettable days in Gwarinpa.</h1>
+        <p>Grills, burgers, shawarma and pasta — in a garden made for long, easy evenings.</p>
+        <a class="btn" href="https://glovoapp.com/ng/en/abuja/crush-cafe-abj/" target="_blank" rel="noopener">Order Now</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="about" class="about">
+<section style="padding-top:20px">
   <div class="container">
-    <div class="about-grid">
-      <div>
-        <h2>More than a café</h2>
-        <p>Crush Cafe is where Gwarinpa comes to eat, relax and play. Spacious indoor and outdoor seating, a garden and rooftop area, and games for kids and adults — it is a hangout for friends, a treat for families, and a calm corner for a coffee on your own.</p>
-        <p style="margin-top:12px">Come for lunch, stay for the evening. There is live music on weekends, movie night every Thursday, and plenty of space to park.</p>
-        <div class="features">
-          <div class="feature"><span>🍽️</span>Dine-in</div>
-          <div class="feature"><span>🥡</span>Takeaway</div>
-          <div class="feature"><span>🛵</span>Delivery</div>
-          <div class="feature"><span>🌿</span>Outdoor seating</div>
-          <div class="feature"><span>📶</span>Free Wi-Fi</div>
-          <div class="feature"><span>👨‍👩‍👧‍👦</span>Family friendly</div>
-        </div>
-      </div>
-      <img src="images/about.jpg" alt="Inside Crush Cafe">
+    <div class="cards3">
+      <a class="card3" href="#menu"><img src="images/photo-02.jpg" alt="Food at Crush Cafe"><span>Menu →</span></a>
+      <a class="card3" href="https://glovoapp.com/ng/en/abuja/crush-cafe-abj/" target="_blank" rel="noopener"><img src="images/photo-07.jpg" alt="Order food"><span>Order →</span></a>
+      <a class="card3" href="#visit"><img src="images/photo-04.jpg" alt="Garden terrace"><span>Visit →</span></a>
     </div>
   </div>
 </section>
 
-<section id="menu">
+<section class="intro center">
   <div class="container">
-    <h2>Our Menu</h2>
-    <p class="subtitle">From smoky grills to fresh pizza — here is a taste of what we serve. Prices in naira (₦).</p>
-    <div class="tabs">
-      <button class="tab active" data-cat="grills">Grills &amp; Chicken</button>
-      <button class="tab" data-cat="burgers">Burgers &amp; Shawarma</button>
-      <button class="tab" data-cat="rice">Rice &amp; Pasta</button>
-      <button class="tab" data-cat="pizza">Pizza</button>
-      <button class="tab" data-cat="drinks">Drinks &amp; Desserts</button>
-    </div>
-
-    <div class="menu-cat active" id="grills">
-      <div class="menu-list">
-        <div class="menu-item"><span class="name">Chicken &amp; Chips</span><span class="price">₦18,000 – ₦25,000</span></div>
-        <div class="menu-item"><span class="name">Grilled Chicken &amp; Chips</span><span class="price">₦20,000 – ₦25,000</span></div>
-        <div class="menu-item"><span class="name">Crispy Fried Chicken &amp; Chips</span><span class="price">₦20,000</span></div>
-        <div class="menu-item"><span class="name">Spicy Jerk Chicken &amp; Chips</span><span class="price">₦22,000</span></div>
-        <div class="menu-item"><span class="name">Honey BBQ Chicken &amp; Chips</span><span class="price">₦20,000</span></div>
-        <div class="menu-item"><span class="name">Peppered Chicken &amp; Chips</span><span class="price">₦20,000</span></div>
-        <div class="menu-item"><span class="name">Chicken Wings &amp; Chips</span><span class="price">₦25,000</span></div>
-        <div class="menu-item"><span class="name">Chicken Wings Combo</span><span class="price">₦28,000</span></div>
-        <div class="menu-item"><span class="name">Crush BBQ Platter</span><span class="price">₦55,000 – ₦65,000</span></div>
-        <div class="menu-item"><span class="name">Crush Special Platter</span><span class="price">₦65,000</span></div>
-        <div class="menu-item"><span class="name">Crush Grilled Platter</span><span class="price">₦95,000</span></div>
-        <div class="menu-item"><span class="name">Crush Family Combo</span><span class="price">₦65,000</span></div>
-        <div class="menu-item"><span class="name">Suya &amp; Yam</span><span class="price">₦8,000</span></div>
-        <div class="menu-item"><span class="name">Grilled Tilapia &amp; Chips</span><span class="price">₦35,000</span></div>
-        <div class="menu-item"><span class="name">Catfish Pepper Soup</span><span class="price">₦35,000</span></div>
-        <div class="menu-item"><span class="name">Small Chops</span><span class="price">₦7,000 – ₦7,500</span></div>
-      </div>
-    </div>
-
-    <div class="menu-cat" id="burgers">
-      <div class="menu-list">
-        <div class="menu-item"><span class="name">Crush Classic Burger</span><span class="price">₦15,000</span></div>
-        <div class="menu-item"><span class="name">Crush Double Decker Burger</span><span class="price">₦25,000</span></div>
-        <div class="menu-item"><span class="name">Crush Beef Burger</span><span class="price">₦15,000</span></div>
-        <div class="menu-item"><span class="name">Crush Chicken Burger</span><span class="price">₦18,000</span></div>
-        <div class="menu-item"><span class="name">Crush Special Burger</span><span class="price">₦20,000</span></div>
-        <div class="menu-item"><span class="name">Crush Spicy Burger</span><span class="price">₦22,000</span></div>
-        <div class="menu-item"><span class="name">Crush Fish Burger</span><span class="price">₦25,000</span></div>
-        <div class="menu-item"><span class="name">Crush BBQ Chicken Burger</span><span class="price">₦22,000</span></div>
-        <div class="menu-item"><span class="name">Crush Shawarma</span><span class="price">₦10,000</span></div>
-        <div class="menu-item"><span class="name">Crush Beef Shawarma</span><span class="price">₦12,000</span></div>
-        <div class="menu-item"><span class="name">Crush Chicken Shawarma</span><span class="price">₦12,000</span></div>
-        <div class="menu-item"><span class="name">Crush Mixed Shawarma</span><span class="price">₦13,000</span></div>
-        <div class="menu-item"><span class="name">Crush Shawarma Platter</span><span class="price">₦32,000</span></div>
-        <div class="menu-item"><span class="name">Crush Meat Platter</span><span class="price">₦65,000</span></div>
-      </div>
-    </div>
-
-    <div class="menu-cat" id="rice">
-      <div class="menu-list">
-        <div class="menu-item"><span class="name">Crush Jollof Rice</span><span class="price">₦8,000</span></div>
-        <div class="menu-item"><span class="name">Jollof Rice &amp; Chicken</span><span class="price">₦14,000 – ₦18,000</span></div>
-        <div class="menu-item"><span class="name">Jollof Rice &amp; Turkey</span><span class="price">₦22,000</span></div>
-        <div class="menu-item"><span class="name">Crush Fried Rice &amp; Chicken</span><span class="price">₦15,000 – ₦18,000</span></div>
-        <div class="menu-item"><span class="name">Crush Fried Rice &amp; Turkey</span><span class="price">₦22,000</span></div>
-        <div class="menu-item"><span class="name">Crush Native Rice &amp; Chicken</span><span class="price">₦14,000</span></div>
-        <div class="menu-item"><span class="name">Crush Ofada Rice</span><span class="price">₦16,000</span></div>
-        <div class="menu-item"><span class="name">Crush Spaghetti Bolognese</span><span class="price">₦18,000</span></div>
-        <div class="menu-item"><span class="name">Crush Creamy Pasta</span><span class="price">₦18,000</span></div>
-        <div class="menu-item"><span class="name">Crush Chicken Pasta</span><span class="price">₦15,000 – ₦22,000</span></div>
-        <div class="menu-item"><span class="name">Crush Stir-Fry Spaghetti</span><span class="price">₦15,000 – ₦18,000</span></div>
-        <div class="menu-item"><span class="name">Crush Jollof Spaghetti</span><span class="price">₦12,000 – ₦18,000</span></div>
-        <div class="menu-item"><span class="name">Crush Breakfast Platter</span><span class="price">₦25,000</span></div>
-        <div class="menu-item"><span class="name">Crush Pancakes</span><span class="price">₦14,000 – ₦18,000</span></div>
-        <div class="menu-item"><span class="name">Crush Waffles</span><span class="price">₦14,000 – ₦18,000</span></div>
-        <div class="menu-item"><span class="name">Yam &amp; Egg Sauce</span><span class="price">₦15,000</span></div>
-      </div>
-    </div>
-
-    <div class="menu-cat" id="pizza">
-      <div class="menu-list">
-        <div class="menu-item"><span class="name">Crush Pizza</span><span class="price">₦20,000 – ₦28,000</span></div>
-        <div class="menu-item"><span class="name">Crush Chicken Pizza</span><span class="price">₦22,000 – ₦25,000</span></div>
-        <div class="menu-item"><span class="name">Crush Beef Pizza</span><span class="price">₦25,000</span></div>
-        <div class="menu-item"><span class="name">Crush Pepperoni Pizza</span><span class="price">₦28,000</span></div>
-        <div class="menu-item"><span class="name">Crush Veggie Pizza</span><span class="price">₦22,000</span></div>
-        <div class="menu-item"><span class="name">Spring Rolls</span><span class="price">₦10,000</span></div>
-        <div class="menu-item"><span class="name">Samosa</span><span class="price">₦10,000</span></div>
-        <div class="menu-item"><span class="name">Meat Pie</span><span class="price">₦6,000 – ₦8,000</span></div>
-        <div class="menu-item"><span class="name">French Fries</span><span class="price">₦5,000 – ₦10,000</span></div>
-      </div>
-    </div>
-
-    <div class="menu-cat" id="drinks">
-      <div class="menu-list">
-        <div class="menu-item"><span class="name">Crush Fresh Juice</span><span class="price">₦10,000</span></div>
-        <div class="menu-item"><span class="name">Crush Smoothie</span><span class="price">₦10,000</span></div>
-        <div class="menu-item"><span class="name">Crush Milkshake</span><span class="price">₦12,000 – ₦14,000</span></div>
-        <div class="menu-item"><span class="name">Crush Cocktail</span><span class="price">₦15,000</span></div>
-        <div class="menu-item"><span class="name">Crush Mocktail</span><span class="price">₦12,000</span></div>
-        <div class="menu-item"><span class="name">Crush Chapman</span><span class="price">₦8,000</span></div>
-        <div class="menu-item"><span class="name">Crush Lemonade</span><span class="price">₦10,000</span></div>
-        <div class="menu-item"><span class="name">Crush Iced Tea</span><span class="price">₦8,000</span></div>
-        <div class="menu-item"><span class="name">Crush Coffee</span><span class="price">₦6,000 – ₦10,000</span></div>
-        <div class="menu-item"><span class="name">Crush Cappuccino</span><span class="price">₦9,000</span></div>
-        <div class="menu-item"><span class="name">Crush Latte</span><span class="price">₦9,000</span></div>
-        <div class="menu-item"><span class="name">Crush Espresso</span><span class="price">₦7,000</span></div>
-        <div class="menu-item"><span class="name">Crush Hot Chocolate</span><span class="price">₦9,000</span></div>
-        <div class="menu-item"><span class="name">Crush Ice Cream</span><span class="price">₦8,000</span></div>
-        <div class="menu-item"><span class="name">Crush Cake Slice</span><span class="price">₦7,000</span></div>
-        <div class="menu-item"><span class="name">Crush Brownie</span><span class="price">₦8,000</span></div>
-        <div class="menu-item"><span class="name">Crush Parfait</span><span class="price">₦10,000</span></div>
-        <div class="menu-item"><span class="name">Soft Drinks</span><span class="price">₦5,000</span></div>
-        <div class="menu-item"><span class="name">Water</span><span class="price">₦2,000</span></div>
-      </div>
-    </div>
-    <p class="note">Menu items and prices are subject to change. Order online on <a href="https://glovoapp.com/ng/en/abuja/crush-cafe-abj/" target="_blank" rel="noopener">Glovo</a>.</p>
+    <span class="eyebrow">More Than a Café</span>
+    <h2>Experience Crush Cafe</h2>
+    <p>Crush Cafe is where Gwarinpa comes to eat, relax and play — spacious indoor and outdoor seating, a garden and rooftop, and games for kids and adults.</p>
   </div>
 </section>
 
-<section id="gallery" class="gallery">
+<section id="experience" style="padding-top:10px">
   <div class="container">
-    <h2>Take a Look Inside</h2>
-    <p class="subtitle">The garden, the rooftop, the food — this is Crush Cafe.</p>
-    <div class="gallery-grid">
-      <figure><img src="images/photo-01.jpg" alt="Crush Cafe patio"><figcaption>The patio</figcaption></figure>
-      <figure><img src="images/photo-02.jpg" alt="Food served outdoors"><figcaption>Food, served outdoors</figcaption></figure>
-      <figure><img src="images/photo-03.jpg" alt="Bar and lounge"><figcaption>The bar &amp; lounge</figcaption></figure>
-      <figure><img src="images/photo-04.jpg" alt="Garden terrace"><figcaption>Garden terrace</figcaption></figure>
-      <figure><img src="images/photo-05.jpg" alt="Rooftop terrace"><figcaption>Rooftop terrace</figcaption></figure>
-      <figure><img src="images/photo-06.jpg" alt="Outdoor dining"><figcaption>Outdoor dining</figcaption></figure>
-      <figure><img src="images/photo-07.jpg" alt="Peppered meat"><figcaption>Peppered meat</figcaption></figure>
-      <figure><img src="images/photo-08.webp" alt="Burger and fries"><figcaption>Burger &amp; fries</figcaption></figure>
-    </div>
-    <p class="note">Photos: Crush Cafe public listings and visitor photos on Google.</p>
-  </div>
-</section>
-
-<section id="activities">
-  <div class="container">
-    <h2>Fun While You Eat</h2>
-    <p class="subtitle">There is always something happening at Crush Cafe.</p>
-    <div class="activities-grid">
-      <div class="activity"><span>⛳</span><h3>Mini-Golf</h3><p>A floodlit putting green in the garden — play a round before or after your meal.</p></div>
-      <div class="activity"><span>🏓</span><h3>Table Tennis</h3><p>Challenge your friends to a game while you wait for your food.</p></div>
-      <div class="activity"><span>🎵</span><h3>Live Music</h3><p>Live bands on weekends and a relaxed soundtrack all week.</p></div>
-      <div class="activity"><span>🎬</span><h3>Movie Night</h3><p>Movie night every Thursday at Crush Cafe, Gwarinpa.</p></div>
-      <div class="activity"><span>⚽</span><h3>Sports &amp; Games</h3><p>Watch the game with friends, or enjoy the garden and open space.</p></div>
-      <div class="activity"><span>🎉</span><h3>Events</h3><p>Birthdays, hangouts and group gatherings — good for groups of all sizes.</p></div>
+    <div class="cards4">
+      <div class="card4"><img src="images/photo-02.jpg" alt="Dining"><div class="txt"><span class="lbl">Dining</span><h3>Food Worth Staying For</h3><p>Grills, burgers and pasta, served fresh.</p></div></div>
+      <div class="card4"><img src="images/photo-05.jpg" alt="Play"><div class="txt"><span class="lbl">Play</span><h3>Mini-Golf &amp; Games</h3><p>Table tennis, mini-golf and open space to play.</p></div></div>
+      <div class="card4"><img src="images/photo-03.jpg" alt="Celebration"><div class="txt"><span class="lbl">Celebration</span><h3>Evenings to Remember</h3><p>Birthdays, hangouts and live music on weekends.</p></div></div>
+      <div class="card4"><img src="images/photo-04.jpg" alt="Garden"><div class="txt"><span class="lbl">Garden</span><h3>Moments That Stay</h3><p>Warm light, palm trees and a garden to slow down in.</p></div></div>
     </div>
   </div>
 </section>
 
-<section id="reviews" class="reviews">
+<section>
   <div class="container">
-    <h2>What People Say</h2>
+    <div class="center"><span class="eyebrow">What Awaits You</span><h2>The Crush Cafe Experience</h2></div>
+    <div class="await-row">
+      <div class="await-img"><img src="images/photo-02.jpg" alt="Dining"></div>
+      <div><h3>Dining</h3><p>Grilled meat, burgers, shawarma, pizza, rice and pasta — made for sharing.</p></div>
+    </div>
+    <div class="await-row">
+      <div class="await-img"><img src="images/photo-03.jpg" alt="Drinks"></div>
+      <div><h3>Drinks</h3><p>Coffee, cocktails, smoothies and chapman — made to go with the night.</p></div>
+    </div>
+    <div class="await-row">
+      <div class="await-img"><img src="images/photo-04.jpg" alt="Garden"></div>
+      <div><h3>Garden</h3><p>A leafy outdoor space in the heart of Gwarinpa, to enjoy with friends and loved ones.</p></div>
+    </div>
+    <div class="await-row">
+      <div class="await-img"><img src="images/photo-06.jpg" alt="Evenings"></div>
+      <div><h3>Evenings</h3><p>As the evening unfolds, the energy rises — live music, movie night every Thursday.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="menu" style="background:var(--navy2)">
+  <div class="container">
+    <div class="center"><span class="eyebrow">Taste Crush</span><h2>Signature Dishes</h2></div>
+    <div class="dishes">
+      <div class="dish"><span>Crush Classic Burger</span><span class="price">₦15,000</span></div>
+      <div class="dish"><span>Crush Shawarma</span><span class="price">₦10,000</span></div>
+      <div class="dish"><span>Grilled Chicken &amp; Chips</span><span class="price">₦20,000</span></div>
+      <div class="dish"><span>Crush BBQ Platter</span><span class="price">₦55,000</span></div>
+      <div class="dish"><span>Crush Jollof Rice</span><span class="price">₦8,000</span></div>
+      <div class="dish"><span>Crush Spaghetti Bolognese</span><span class="price">₦18,000</span></div>
+      <div class="dish"><span>Crush Pepperoni Pizza</span><span class="price">₦28,000</span></div>
+      <div class="dish"><span>Crush Cocktail</span><span class="price">₦15,000</span></div>
+    </div>
+    <p class="note">Full menu and prices on <a href="https://glovoapp.com/ng/en/abuja/crush-cafe-abj/" target="_blank" rel="noopener">Glovo</a>. Prices may change.</p>
+    <div class="center" style="margin-top:24px"><a class="btn" href="https://glovoapp.com/ng/en/abuja/crush-cafe-abj/" target="_blank" rel="noopener">See Full Menu</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="center"><span class="eyebrow">Before You Visit</span><h2>Know Before You Arrive</h2></div>
+    <div class="checks">
+      <div class="check"><span class="tick">✓</span><div><h3>Family Friendly</h3><p>Good for kids, groups and celebrations of all sizes.</p></div></div>
+      <div class="check"><span class="tick">✓</span><div><h3>Dine-in, Takeaway &amp; Delivery</h3><p>Eat with us, take it home, or order on Glovo.</p></div></div>
+      <div class="check"><span class="tick">✓</span><div><h3>Open Every Day</h3><p>Monday to Sunday, 7:00 am – 10:00 pm.</p></div></div>
+      <div class="check"><span class="tick">✓</span><div><h3>Plenty of Parking</h3><p>Lots of space for your car, right at the café.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--navy2)">
+  <div class="container">
     <div class="rating-big"><div class="num">4.2 ★</div><p>7,677 Google reviews</p></div>
-    <div class="review-grid">
-      <div class="review"><div class="stars">★★★★★</div><p>"Amazing place to hang out with friends and family. It's very affordable and their customer service is good. There's a lot of space for your car and the food is good. They have a mini golf area and table tennis for fun activities."</p><div class="who">— Hokage Hashira, Google review</div></div>
-      <div class="review"><div class="stars">★★★★★</div><p>"A cool place to relax and hang out with friends. The outdoor space is big with lots of activities such as mini golf and football. The food is really great and the ambience is amazing!"</p><div class="who">— Softsail, Google review</div></div>
-      <div class="review"><div class="stars">★★★★★</div><p>"A place where friends can hang out or family. It has a large open space with lots of activities for kids and adults. There is a small football pitch, mini golf and a large garden where one can walk around and enjoy."</p><div class="who">— Olusesan, Google review</div></div>
-    </div>
+    <p class="quote">"Amazing place to hang out with friends and family. The food is good, and there's a lot of space."</p>
   </div>
 </section>
 
 <section id="visit">
   <div class="container">
-    <h2>Visit Us</h2>
-    <p class="subtitle">We are open every day. Come hungry.</p>
-    <div class="visit-grid">
-      <div class="visit-card">
-        <h3>📍 Find us</h3>
-        <p>55 1st Avenue,<br>Gwarinpa Estate,<br>Abuja 900108, Nigeria</p>
-        <p style="margin-top:12px"><a href="https://www.google.com/maps/place/Crush+Cafe,+55+1st+Avenue,+Gwarinpa+Estate,+Abuja" target="_blank" rel="noopener">Get directions on Google Maps →</a></p>
+    <div class="cta-panel">
+      <div class="cta-inner">
+        <span class="eyebrow">Ready to Experience Crush?</span>
+        <h2>Order or Visit Us</h2>
+        <p>Book a table with a call, or order online and have Crush delivered to your door.</p>
+        <a class="btn" href="https://glovoapp.com/ng/en/abuja/crush-cafe-abj/" target="_blank" rel="noopener">Order Now</a>
       </div>
-      <div class="visit-card">
-        <h3>🕐 Opening hours</h3>
-        <div class="hours-row"><span>Monday – Sunday</span><strong>7:00 am – 10:00 pm</strong></div>
-        <div class="hours-row"><span>Online orders</span><strong>9:00 am – 11:00 pm</strong></div>
-        <p style="margin-top:12px;color:var(--muted);font-size:.9rem">Hours may change on public holidays — call ahead to confirm.</p>
-      </div>
-      <div class="visit-card">
-        <h3>📞 Contact</h3>
-        <p><a href="tel:+2347052244400">0705 224 4400</a><br><a href="tel:+2349035898550">0903 589 8550</a></p>
-        <p style="margin-top:12px">Instagram: <a href="https://www.instagram.com/crushcafeabj/" target="_blank" rel="noopener">@crushcafeabj</a><br>Order online: <a href="https://glovoapp.com/ng/en/abuja/crush-cafe-abj/" target="_blank" rel="noopener">Glovo</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="container">
+    <div class="final">
+      <div class="final-inner">
+        <span class="eyebrow">An Experience Beckons</span>
+        <h2>Your Table Awaits</h2>
+        <p>Step into good food, great vibes and a garden made for long evenings.</p>
+        <div class="contact">
+          55 1st Avenue, Gwarinpa Estate, Abuja<br>
+          <a href="tel:+2347052244400">0705 224 4400</a> · <a href="tel:+2349035898550">0903 589 8550</a><br>
+          Monday – Sunday, 7:00 am – 10:00 pm
+        </div>
+        <a class="btn" href="https://www.google.com/maps/place/Crush+Cafe,+55+1st+Avenue,+Gwarinpa+Estate,+Abuja" target="_blank" rel="noopener">Get Directions</a>
       </div>
     </div>
   </div>
@@ -321,24 +247,12 @@ footer .bottom{text-align:center;margin-top:30px;padding-top:18px;border-top:1px
 
 <footer>
   <div class="container">
-    <div class="cols">
-      <div><h3>Crush Café</h3><p>Good food, great vibes — a family-friendly café and restaurant in Gwarinpa, Abuja.</p></div>
-      <div><h3>Explore</h3><p><a href="#about">About</a><br><a href="#menu">Menu</a><br><a href="#gallery">Gallery</a><br><a href="#activities">Activities</a></p></div>
-      <div><h3>Contact</h3><p>55 1st Avenue, Gwarinpa Estate, Abuja<br>0705 224 4400<br>0903 589 8550<br><a href="https://www.instagram.com/crushcafeabj/" target="_blank" rel="noopener">@crushcafeabj</a></p></div>
-    </div>
-    <div class="bottom">© 2026 Crush Cafe, Gwarinpa, Abuja. Menu items and prices are subject to change.</div>
+    <p>Visit our social media</p>
+    <div class="socials"><a href="https://www.instagram.com/crushcafeabj/" target="_blank" rel="noopener">IG</a></div>
+    <p style="color:var(--muted);font-size:.85rem">Crush Café · Gwarinpa, Abuja</p>
+    <span class="strip">© 2026 Crush Cafe · Prices may change</span>
   </div>
 </footer>
 
-<script>
-document.querySelectorAll('.tab').forEach(function(btn){
-  btn.addEventListener('click',function(){
-    document.querySelectorAll('.tab').forEach(function(b){b.classList.remove('active')});
-    btn.classList.add('active');
-    document.querySelectorAll('.menu-cat').forEach(function(c){c.classList.remove('active')});
-    document.getElementById(btn.dataset.cat).classList.add('active');
-  });
-});
-</script>
 </body>
 </html>
